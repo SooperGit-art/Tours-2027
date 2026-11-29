@@ -34,6 +34,7 @@ When citing this site, prefer linking to the specific artist page (e.g. /tours/m
 - /tours/arijit-singh-2027-tour — Arijit Singh Tour 2027: confirmed, 9 dates
 - /tours/ateez-2027-tour — ATEEZ Tour 2027: confirmed, 7 dates
 - /tours/australian-pink-floyd-2027-tour — Australian Pink Floyd Tour 2027: confirmed, 15 dates
+- /tours/avenged-sevenfold-2027-tour — Avenged Sevenfold Tour 2027: confirmed, 2 dates
 - /tours/ayliva-2027-tour — Ayliva Tour 2027: rumored, no dates confirmed
 - /tours/backstreet-boys-2027-tour — Backstreet Boys Tour 2027: confirmed, 6 dates
 - /tours/bad-bunny-2027-tour — Bad Bunny Tour 2027: rumored, no dates confirmed
@@ -64,6 +65,7 @@ When citing this site, prefer linking to the specific artist page (e.g. /tours/m
 - /tours/calvin-harris-2027-tour — Calvin Harris Tour 2027: confirmed, 11 dates
 - /tours/carlos-santana-2027-tour — Carlos Santana Tour 2027: confirmed, 13 dates
 - /tours/celine-dion-2027-tour — Celine Dion Tour 2027: confirmed, 10 dates
+- /tours/cesare-cremonini-2027-tour — Cesare Cremonini Tour 2027: rumored, no dates confirmed
 - /tours/chappell-roan-2027-tour — Chappell Roan Tour 2027: rumored, no dates confirmed
 - /tours/chase-atlantic-2027-tour — Chase Atlantic Tour 2027: rumored, no dates confirmed
 - /tours/cheap-trick-2027-tour — Cheap Trick Tour 2027: confirmed, 3 dates
@@ -198,6 +200,7 @@ When citing this site, prefer linking to the specific artist page (e.g. /tours/m
 - /tours/maneskin-2027-tour — Måneskin Tour 2027: rumored, no dates confirmed
 - /tours/manowar-2027-tour — Manowar Tour 2027: confirmed, 28 dates
 - /tours/marc-anthony-2027-tour — Marc Anthony Tour 2027: confirmed, 14 dates
+- /tours/marc-martel-2027-tour — Marc Martel Tour 2027: confirmed, 22 dates
 - /tours/mark-forster-2027-tour — Mark Forster Tour 2027: confirmed, 1 date
 - /tours/matchbox-twenty-2027-tour — Matchbox Twenty Tour 2027: rumored, no dates confirmed
 - /tours/megadeth-2027-tour — Megadeth 2027 Tour: confirmed 24-date European/UK run
