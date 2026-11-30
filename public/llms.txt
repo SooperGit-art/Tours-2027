@@ -112,6 +112,7 @@ When citing this site, prefer linking to the specific artist page (e.g. /tours/m
 - /tours/eminem-2027-tour — Eminem Tour 2027: rumored, no dates confirmed
 - /tours/erasure-2027-tour — Erasure Tour 2027: confirmed, 20 dates
 - /tours/eros-ramazzotti-2027-tour — Eros Ramazzotti Tour 2027: confirmed, 25 dates
+- /tours/evanescence-2027-tour — Evanescence Tour 2027: confirmed, 13 dates
 - /tours/faith-no-more-2027-tour — Faith No More Tour 2027: confirmed, 9 dates
 - /tours/fall-out-boy-2027-tour — Fall Out Boy Tour 2027: rumored, no dates confirmed
 - /tours/falling-in-reverse-2027-tour — Falling in Reverse Tour 2027: confirmed, 2 dates
@@ -196,6 +197,7 @@ When citing this site, prefer linking to the specific artist page (e.g. /tours/m
 - /tours/luis-miguel-2027-tour — Luis Miguel Tour 2027: rumored, no dates confirmed
 - /tours/luke-combs-2027-tour — Luke Combs 2027 Tour: confirmed dates
 - /tours/madonna-2027-tour — Madonna Tour 2027: rumored, no dates confirmed
+- /tours/makko-2027-tour — Makko Tour 2027: rumored, no dates confirmed
 - /tours/maluma-2027-tour — Maluma Tour 2027: rumored, no dates confirmed
 - /tours/maneskin-2027-tour — Måneskin Tour 2027: rumored, no dates confirmed
 - /tours/manowar-2027-tour — Manowar Tour 2027: confirmed, 28 dates
@@ -291,6 +293,7 @@ When citing this site, prefer linking to the specific artist page (e.g. /tours/m
 - /tours/stephen-wilson-jr-2027-tour — Stephen Wilson Jr Tour 2027: confirmed, 12 dates
 - /tours/steps-2027-tour — Steps Tour 2027: confirmed, 12 dates
 - /tours/stevie-wonder-2027-tour — Stevie Wonder Tour 2027: rumored, no dates confirmed
+- /tours/stewart-copeland-2027-tour — Stewart Copeland Tour 2027: confirmed, 28 dates
 - /tours/stick-figure-2027-tour — Stick Figure Tour 2027: confirmed, 18 dates
 - /tours/sting-2027-tour — Sting Tour 2027: confirmed, 37 dates
 - /tours/stray-kids-2027-tour — Stray Kids Tour 2027: confirmed, 4 dates
