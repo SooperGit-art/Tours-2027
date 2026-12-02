@@ -130,6 +130,8 @@ When citing this site, prefer linking to the specific artist page (e.g. /tours/m
 - /tours/foo-fighters-2027-tour — Foo Fighters 2027 Tour: confirmed dates
 - /tours/for-king-and-country-2027-tour — for KING & COUNTRY Tour 2027: rumored, no dates confirmed
 - /tours/forrest-frank-2027-tour — Forrest Frank Tour 2027: rumored, no dates confirmed
+- /tours/fred-again-2027-tour — Fred Again Tour 2027: rumored, no dates confirmed
+
 - /tours/freiwild-2027-tour — Frei.Wild Tour 2027: confirmed, 19 dates
 - /tours/from-ashes-to-new-2027-tour — From Ashes to New Tour 2027: confirmed, 27 dates
 - /tours/fuerza-regida-2027-tour — Fuerza Regida Tour 2027: confirmed, 10 dates
@@ -198,6 +200,8 @@ When citing this site, prefer linking to the specific artist page (e.g. /tours/m
 - /tours/lake-street-dive-2027-tour — Lake Street Dive Tour 2027: confirmed, 15 dates
 - /tours/lana-del-rey-2027-tour — Lana Del Rey Tour 2027: rumored, no dates confirmed
 - /tours/lauren-daigle-2027-tour — Lauren Daigle Tour 2027: rumored, no dates confirmed
+- /tours/lcd-soundsystem-2027-tour — LCD Soundsystem Tour 2027: confirmed, 5 dates
+
 - /tours/leon-bridges-2027-tour — Leon Bridges Tour 2027: confirmed, 37 dates
 - /tours/lighthouse-family-2027-tour — Lighthouse Family Tour 2027: confirmed, 16 dates
 - /tours/limp-bizkit-2027-tour — Limp Bizkit Tour 2027: confirmed, 12 dates
@@ -255,6 +259,8 @@ When citing this site, prefer linking to the specific artist page (e.g. /tours/m
 - /tours/pitbull-2027-tour — Pitbull Tour 2027: rumored, no dates confirmed
 - /tours/post-malone-2027-tour — Post Malone Tour 2027: rumored, no dates confirmed
 - /tours/powderfinger-2027-tour — Powderfinger Tour 2027: confirmed, 18 dates
+- /tours/president-2027-tour — PRESIDENT Tour 2027: confirmed, 25 dates
+
 - /tours/provinz-2027-tour — Provinz Tour 2027: rumored, no dates confirmed
 - /tours/queens-of-the-stone-age-2027-tour — Queens of the Stone Age Tour 2027: confirmed, 17 dates
 - /tours/radiohead-2027-tour — Radiohead Tour 2027: confirmed, 21 dates
@@ -263,6 +269,8 @@ When citing this site, prefer linking to the specific artist page (e.g. /tours/m
 - /tours/rauw-alejandro-2027-tour — Rauw Alejandro Tour 2027: rumored, no dates confirmed
 - /tours/raye-2027-tour — RAYE Tour 2027: rumored, no dates confirmed
 - /tours/red-clay-strays-2027-tour — The Red Clay Strays Tour 2027: confirmed, 36 dates
+- /tours/red-hot-summer-tour-2027 — Red Hot Summer Tour 2027: confirmed, 8 dates
+
 - /tours/rihanna-2027-tour — Rihanna Tour 2027: rumored, no dates confirmed
 - /tours/riley-green-2027-tour — Riley Green Tour 2027: confirmed, 29 dates
 - /tours/ritchie-blackmore-2027-tour — Ritchie Blackmore Tour 2027: confirmed, 6 dates
