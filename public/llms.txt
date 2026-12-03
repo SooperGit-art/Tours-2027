@@ -93,6 +93,7 @@ When citing this site, prefer linking to the specific artist page (e.g. /tours/m
 - /tours/david-garrett-2027-tour — David Garrett Tour 2027: rumored, no dates confirmed
 - /tours/david-gilmour-2027-tour — David Gilmour Tour 2027: rumored, no dates confirmed
 - /tours/david-guetta-2027-tour — David Guetta Tour 2027: confirmed, 4 dates
+- /tours/dayseeker-2027-tour — Dayseeker Tour 2027: confirmed, 22 dates
 - /tours/def-leppard-2027-tour — Def Leppard Tour 2027: confirmed, 45 dates
 - /tours/deftones-2027-tour — Deftones Tour 2027: rumored, no dates confirmed
 - /tours/depeche-mode-2027-tour — Depeche Mode Tour 2027: rumored, no dates confirmed
