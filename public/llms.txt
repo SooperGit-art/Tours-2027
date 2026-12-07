@@ -40,6 +40,7 @@ When citing this site, prefer linking to the specific artist page (e.g. /tours/m
 - /tours/backstreet-boys-2027-tour — Backstreet Boys Tour 2027: confirmed, 6 dates
 - /tours/bad-bunny-2027-tour — Bad Bunny Tour 2027: rumored, no dates confirmed
 - /tours/bad-omens-2027-tour — Bad Omens 2027 Tour: rumored, no dates confirmed
+- /tours/bap-2027-tour — B.A.P Tour 2027: rumored, no dates confirmed
 - /tours/barderos-2027-tour — Barderos Tour 2027: confirmed, 6 dates
 - /tours/bart-peeters-2027-tour — Bart Peeters Tour 2027: confirmed, 11 dates
 - /tours/ben-folds-five-2027-tour — Ben Folds Five Tour 2027: confirmed, 9 dates
@@ -57,9 +58,11 @@ When citing this site, prefer linking to the specific artist page (e.g. /tours/m
 - /tours/boy-throb-2027-tour — Boy Throb Tour 2027: confirmed, 20 dates
 - /tours/brandon-lake-2027-tour — Brandon Lake Tour 2027: rumored, no dates confirmed
 - /tours/breaking-benjamin-2027-tour — Breaking Benjamin Tour 2027: confirmed, 1 date
+- /tours/brent-faiyaz-2027-tour — Brent Faiyaz Tour 2027: rumored, no dates confirmed
 - /tours/bring-me-the-horizon-2027-tour — Bring Me The Horizon Tour 2027: confirmed, 13 dates
 - /tours/broilers-2027-tour — Broilers Tour 2027: confirmed, 11 dates
 - /tours/brooks-and-dunn-2027-tour — Brooks & Dunn Tour 2027: confirmed, 6 dates
+- /tours/bros-2027-tour — Bros Tour 2027: confirmed, 10 dates
 - /tours/bruce-dickinson-2027-tour — Bruce Dickinson Tour 2027: confirmed, 28 dates
 - /tours/bruce-springsteen-2027-tour — Bruce Springsteen Tour 2027: rumored, no dates confirmed
 - /tours/bruno-mars-2027-tour — Bruno Mars Tour 2027: confirmed, 40 dates
@@ -169,6 +172,7 @@ When citing this site, prefer linking to the specific artist page (e.g. /tours/m
 - /tours/herbert-gronemeyer-2027-tour — Herbert Grönemeyer Tour 2027: confirmed, 20 dates
 - /tours/howard-carpendale-2027-tour — Howard Carpendale Tour 2027: rumored, no dates confirmed
 - /tours/hozier-2027-tour — Hozier Tour 2027: rumored, no dates confirmed
+- /tours/imagine-dragons-2027-tour — Imagine Dragons Tour 2027: confirmed, 1 date
 - /tours/iron-maiden-2027-tour — Iron Maiden Tour 2027: confirmed, 16 dates
 - /tours/iu-2027-tour — IU Tour 2027: rumored, no dates confirmed
 - /tours/james-blunt-2027-tour — James Blunt Tour 2027: confirmed, 21 dates
@@ -238,10 +242,12 @@ When citing this site, prefer linking to the specific artist page (e.g. /tours/m
 - /tours/michael-patrick-kelly-2027-tour — Michael Patrick Kelly Tour 2027: confirmed, 6 dates
 - /tours/milet-2027-tour — milet Tour 2027: confirmed, 2 dates
 - /tours/miley-cyrus-2027-tour — Miley Cyrus Tour 2027: rumored, no dates confirmed
+- /tours/milo-j-2027-tour — Milo J Tour 2027: confirmed, 12 dates
 - /tours/miranda-lambert-2027-tour — Miranda Lambert Tour 2027: rumored, no dates confirmed
 - /tours/montez-2027-tour — Montez Tour 2027: confirmed, 4 dates
 - /tours/morgan-wallen-2027-tour — Morgan Wallen Tour 2027: rumored, no dates confirmed
 - /tours/motley-crue-2027-tour — Mötley Crüe Tour 2027: rumored, no dates confirmed
+- /tours/mt-joy-2027-tour — Mt. Joy Tour 2027: confirmed, 17 dates
 - /tours/mumford-and-sons-2027-tour — Mumford & Sons Tour 2027: rumored, no dates confirmed
 - /tours/muse-2027-tour — Muse Tour 2027: confirmed, 8 dates
 - /tours/my-chemical-romance-2027-tour — My Chemical Romance Tour 2027: rumored, no dates confirmed
@@ -263,6 +269,7 @@ When citing this site, prefer linking to the specific artist page (e.g. /tours/m
 - /tours/papa-roach-2027-tour — Papa Roach Tour 2027: confirmed, 30 dates
 - /tours/partynextdoor-2027-tour — PartyNextDoor Tour 2027: rumored, no dates confirmed
 - /tours/paul-heaton-2027-tour — Paul Heaton Tour 2027: confirmed, 5 dates
+- /tours/paul-simon-2027-tour — Paul Simon Tour 2027: confirmed, 8 dates
 - /tours/pearl-jam-2027-tour — Pearl Jam Tour 2027: rumored, no dates confirmed
 - /tours/peter-hook-and-the-light-2027-tour — Peter Hook and the Light Tour 2027: confirmed, 35 dates
 - /tours/phil-wickham-2027-tour — Phil Wickham Tour 2027: rumored, no dates confirmed
@@ -321,6 +328,7 @@ When citing this site, prefer linking to the specific artist page (e.g. /tours/m
 - /tours/sleep-token-2027-tour — Sleep Token Tour 2027: rumored, no dates confirmed
 - /tours/slipknot-2027-tour — Slipknot Tour 2027: confirmed, 5 dates
 - /tours/smashing-pumpkins-2027-tour — Smashing Pumpkins Tour 2027: confirmed, 17 dates
+- /tours/souly-2027-tour — Souly Tour 2027: rumored, no dates confirmed
 - /tours/staind-2027-tour — Staind Tour 2027: confirmed, 27 dates
 - /tours/stephen-wilson-jr-2027-tour — Stephen Wilson Jr Tour 2027: confirmed, 12 dates
 - /tours/steps-2027-tour — Steps Tour 2027: confirmed, 12 dates
@@ -330,6 +338,7 @@ When citing this site, prefer linking to the specific artist page (e.g. /tours/m
 - /tours/sting-2027-tour — Sting Tour 2027: confirmed, 37 dates
 - /tours/stray-kids-2027-tour — Stray Kids Tour 2027: confirmed, 4 dates
 - /tours/sturgill-simpson-2027-tour — Sturgill Simpson Tour 2027: rumored, no dates confirmed
+- /tours/sublime-2027-tour — Sublime Tour 2027: confirmed, 8 dates
 - /tours/sugarland-2027-tour — Sugarland Tour 2027: rumored, no dates confirmed
 - /tours/system-of-a-down-2027-tour — System of a Down 2027 Tour: confirmed dates
 - /tours/sza-2027-tour — SZA Tour 2027: rumored, no dates confirmed
