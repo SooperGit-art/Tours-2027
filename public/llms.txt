@@ -175,6 +175,7 @@ When citing this site, prefer linking to the specific artist page (e.g. /tours/m
 - /tours/imagine-dragons-2027-tour — Imagine Dragons Tour 2027: confirmed, 1 date
 - /tours/iron-maiden-2027-tour — Iron Maiden Tour 2027: confirmed, 16 dates
 - /tours/iu-2027-tour — IU Tour 2027: rumored, no dates confirmed
+- /tours/jack-white-2027-tour — Jack White Tour 2027: confirmed, 12 dates
 - /tours/james-blunt-2027-tour — James Blunt Tour 2027: confirmed, 21 dates
 - /tours/james-taylor-2027-tour — James Taylor Tour 2027: confirmed, 9 dates
 - /tours/jamie-miller-2027-tour — Jamie Miller Tour 2027: confirmed, 6 dates
@@ -190,6 +191,7 @@ When citing this site, prefer linking to the specific artist page (e.g. /tours/m
 - /tours/jimmy-barnes-2027-tour — Jimmy Barnes Tour 2027: confirmed, 13 dates
 - /tours/joe-bonamassa-2027-tour — Joe Bonamassa Tour 2027: confirmed, 5 dates
 - /tours/john-mayer-2027-tour — John Mayer Tour 2027: confirmed, 6 dates
+- /tours/jon-pardi-2027-tour — Jon Pardi Tour 2027: confirmed, 13 dates
 - /tours/jonas-brothers-2027-tour — Jonas Brothers Tour 2027: rumored, no dates confirmed
 - /tours/josh-ross-2027-tour — Josh Ross Tour 2027: confirmed, 20 dates
 - /tours/josiah-queen-2027-tour — Josiah Queen Tour 2027: confirmed, 17 dates
@@ -359,6 +361,7 @@ When citing this site, prefer linking to the specific artist page (e.g. /tours/m
 - /tours/the-strokes-2027-tour — The Strokes Tour 2027: confirmed, 9 dates
 - /tours/the-struts-2027-tour — The Struts Tour 2027: confirmed, 45 dates
 - /tours/the-weeknd-2027-tour — The Weeknd Tour 2027: rumored, no dates confirmed
+- /tours/third-eye-blind-2027-tour — Third Eye Blind Tour 2027: confirmed, 28 dates
 - /tours/three-days-grace-2027-tour — Three Days Grace Tour 2027: rumored, no dates confirmed
 - /tours/till-lindemann-2027-tour — Till Lindemann Tour 2027: confirmed, 33 dates
 - /tours/tinashe-2027-tour — Tinashe Tour 2027: confirmed, 18 dates
