@@ -243,6 +243,7 @@ When citing this site, prefer linking to the specific artist page (e.g. /tours/m
 - /tours/limp-bizkit-2027-tour — Limp Bizkit Tour 2027: confirmed, 12 dates
 - /tours/linkin-park-2027-tour — Linkin Park Tour 2027: rumored, no dates confirmed
 - /tours/lola-young-2027-tour — Lola Young Tour 2027: confirmed, 25 dates
+- /tours/lorde-2027-tour — Lorde Tour 2027: rumored, no dates confirmed
 - /tours/luis-miguel-2027-tour — Luis Miguel Tour 2027: rumored, no dates confirmed
 - /tours/luke-bryan-2027-tour — Luke Bryan Tour 2027: confirmed, 6 dates
 - /tours/luke-combs-2027-tour — Luke Combs 2027 Tour: confirmed dates
@@ -424,3 +425,4 @@ When citing this site, prefer linking to the specific artist page (e.g. /tours/m
 - /tours/zac-brown-band-2027-tour — Zac Brown Band Tour 2027: rumored, no dates confirmed
 - /tours/zach-bryan-2027-tour — Zach Bryan Tour 2027: rumored, no dates confirmed
 - /tours/zahide-2027-tour — Zahide Tour 2027: confirmed, 9 dates
+- /tours/zz-top-2027-tour — ZZ Top Tour 2027: confirmed, 28 dates
