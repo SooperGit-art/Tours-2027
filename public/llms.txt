@@ -65,6 +65,7 @@ When citing this site, prefer linking to the specific artist page (e.g. /tours/m
 - /tours/breaking-benjamin-2027-tour — Breaking Benjamin Tour 2027: confirmed, 1 date
 - /tours/brent-faiyaz-2027-tour — Brent Faiyaz Tour 2027: rumored, no dates confirmed
 - /tours/bring-me-the-horizon-2027-tour — Bring Me The Horizon Tour 2027: confirmed, 13 dates
+- /tours/brit-floyd-2027-tour — Brit Floyd Tour 2027: confirmed, 64 dates
 - /tours/broilers-2027-tour — Broilers Tour 2027: confirmed, 11 dates
 - /tours/brooks-and-dunn-2027-tour — Brooks & Dunn Tour 2027: confirmed, 6 dates
 - /tours/bros-2027-tour — Bros Tour 2027: confirmed, 10 dates
@@ -193,6 +194,7 @@ When citing this site, prefer linking to the specific artist page (e.g. /tours/m
 - /tours/james-taylor-2027-tour — James Taylor Tour 2027: confirmed, 9 dates
 - /tours/jamie-miller-2027-tour — Jamie Miller Tour 2027: confirmed, 6 dates
 - /tours/jamiroquai-2027-tour — Jamiroquai Tour 2027: confirmed, 7 dates
+- /tours/jan-delay-2027-tour — Jan Delay Tour 2027: confirmed, 15 dates
 - /tours/jason-aldean-2027-tour — Jason Aldean Tour 2027: confirmed, 5 dates
 - /tours/jason-isbell-2027-tour — Jason Isbell Tour 2027: confirmed, 39 dates
 - /tours/jay-wheeler-2027-tour — Jay Wheeler Tour 2027: confirmed, 27 dates
@@ -210,9 +212,11 @@ When citing this site, prefer linking to the specific artist page (e.g. /tours/m
 - /tours/jonas-brothers-2027-tour — Jonas Brothers Tour 2027: rumored, no dates confirmed
 - /tours/josh-ross-2027-tour — Josh Ross Tour 2027: confirmed, 20 dates
 - /tours/josiah-queen-2027-tour — Josiah Queen Tour 2027: confirmed, 17 dates
+- /tours/journey-2027-tour — Journey Tour 2027: confirmed, 3 dates
 - /tours/judas-priest-2027-tour — Judas Priest Tour 2027: confirmed 2027 festival appearances (Tons of Rock Oslo, Tuska Helsinki)
 - /tours/junior-h-2027-tour — Junior H Tour 2027: confirmed, 12 dates
 - /tours/justin-bieber-2027-tour — Justin Bieber 2027 Tour: no tour confirmed, debunks viral fake tour dates
+- /tours/justin-hayward-2027-tour — Justin Hayward Tour 2027: confirmed, 16 dates
 - /tours/justin-timberlake-2027-tour — Justin Timberlake Tour 2027: rumored, no dates confirmed
 - /tours/kanye-west-2027-tour — Kanye West Tour 2027: rumored, no dates confirmed
 - /tours/karol-g-2027-tour — Karol G Tour 2027: confirmed, 17 dates
