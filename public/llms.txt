@@ -129,6 +129,7 @@ When citing this site, prefer linking to the specific artist page (e.g. /tours/m
 - /tours/donny-osmond-2027-tour — Donny Osmond Tour 2027: confirmed, 12 dates
 - /tours/drake-2027-tour — Drake 2027 Tour: no tour confirmed
 - /tours/drive-by-truckers-2027-tour — Drive-By Truckers Tour 2027: confirmed, 54 dates
+- /tours/dropkick-murphys-2027-tour — Dropkick Murphys Tour 2027: confirmed, 45 dates
 - /tours/dua-lipa-2027-tour — Dua Lipa Tour 2027: rumored, no dates confirmed
 - /tours/duran-duran-2027-tour — Duran Duran Tour 2027: rumored, no dates confirmed
 - /tours/earth-wind-and-fire-2027-tour — Earth Wind and Fire Tour 2027: confirmed, 45 dates
@@ -257,6 +258,7 @@ When citing this site, prefer linking to the specific artist page (e.g. /tours/m
 - /tours/lituation-2027-tour — Lituation Tour 2027: confirmed, 22 dates
 - /tours/lola-young-2027-tour — Lola Young Tour 2027: confirmed, 25 dates
 - /tours/lorde-2027-tour — Lorde Tour 2027: rumored, no dates confirmed
+- /tours/ludovico-einaudi-2027-tour — Ludovico Einaudi Tour 2027: confirmed, 25 dates
 - /tours/luis-miguel-2027-tour — Luis Miguel Tour 2027: rumored, no dates confirmed
 - /tours/luke-bryan-2027-tour — Luke Bryan Tour 2027: confirmed, 6 dates
 - /tours/luke-combs-2027-tour — Luke Combs 2027 Tour: confirmed dates
@@ -270,6 +272,7 @@ When citing this site, prefer linking to the specific artist page (e.g. /tours/m
 - /tours/marc-anthony-2027-tour — Marc Anthony Tour 2027: confirmed, 14 dates
 - /tours/marc-martel-2027-tour — Marc Martel Tour 2027: confirmed, 22 dates
 - /tours/mariah-the-scientist-2027-tour — Mariah the Scientist Tour 2027: confirmed, 2 dates
+- /tours/marilyn-manson-2027-tour — Marilyn Manson Tour 2027: confirmed, 26 dates
 - /tours/mark-forster-2027-tour — Mark Forster Tour 2027: confirmed, 1 date
 - /tours/matchbox-twenty-2027-tour — Matchbox Twenty Tour 2027: rumored, no dates confirmed
 - /tours/mayday-parade-2027-tour — Mayday Parade Tour 2027: confirmed, 39 dates
@@ -416,6 +419,7 @@ When citing this site, prefer linking to the specific artist page (e.g. /tours/m
 - /tours/tommy-blaize-2027-tour — Tommy Blaize Tour 2027: confirmed, 4 dates
 - /tours/tool-2027-tour — Tool Tour 2027: rumored, no dates confirmed
 - /tours/toto-2027-tour — Toto Tour 2027: confirmed, 3 dates
+- /tours/trans-siberian-orchestra-2027-tour — Trans-Siberian Orchestra Tour 2027: rumored, no dates confirmed
 - /tours/travis-tritt-2027-tour — Travis Tritt Tour 2027: confirmed, 14 dates
 - /tours/treaty-oak-revival-2027-tour — Treaty Oak Revival Tour 2027: confirmed, 12 dates
 - /tours/twenty-one-pilots-2027-tour — Twenty One Pilots Tour 2027: rumored, no dates confirmed
@@ -433,6 +437,7 @@ When citing this site, prefer linking to the specific artist page (e.g. /tours/m
 - /tours/warped-tour-2027 — Vans Warped Tour 2027: festival dates confirmed
 - /tours/warren-zeiders-2027-tour — Warren Zeiders Tour 2027: confirmed, 16 dates
 - /tours/westlife-2027-tour — Westlife Tour 2027: confirmed, 12 dates
+- /tours/when-we-were-young-2027 — When We Were Young 2027: confirmed, 1 date
 - /tours/wiggles-2027-tour — The Wiggles Tour 2027: confirmed, 5 dates
 - /tours/wilco-2027-tour — Wilco Tour 2027: confirmed, 34 dates
 - /tours/will-young-2027-tour — Will Young Tour 2027: confirmed, 16 dates
