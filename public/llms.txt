@@ -194,6 +194,7 @@ When citing this site, prefer linking to the specific artist page (e.g. /tours/m
 - /tours/hayley-williams-2027-tour — Hayley Williams Tour 2027: confirmed, 14 dates
 - /tours/heilung-2027-tour — Heilung Tour 2027: confirmed, 25 dates
 - /tours/helene-fischer-2027-tour — Helene Fischer Tour 2027: rumored, no dates confirmed
+- /tours/helge-schneider-2027-tour — Helge Schneider Tour 2027: confirmed, 34 dates
 - /tours/herbert-gronemeyer-2027-tour — Herbert Grönemeyer Tour 2027: confirmed, 20 dates
 - /tours/howard-carpendale-2027-tour — Howard Carpendale Tour 2027: rumored, no dates confirmed
 - /tours/hozier-2027-tour — Hozier Tour 2027: rumored, no dates confirmed
@@ -233,7 +234,7 @@ When citing this site, prefer linking to the specific artist page (e.g. /tours/m
 - /tours/karol-g-2027-tour — Karol G Tour 2027: confirmed, 17 dates
 - /tours/katseye-2027-tour — KATSEYE Tour 2027: confirmed, 11 dates
 - /tours/kendrick-lamar-2027-tour — Kendrick Lamar Tour 2027: rumored, no dates confirmed
-- /tours/kenny-chesney-2027-tour — Kenny Chesney 2027 Tour: rumored, no dates confirmed
+- /tours/kenny-chesney-2027-tour — Kenny Chesney Tour 2027: confirmed, 20 dates
 - /tours/kessoku-band-2027-tour — Kessoku Band Tour 2027: confirmed, 4 dates
 - /tours/king-gizzard-2027-tour — King Gizzard Tour 2027: confirmed, 23 dates
 - /tours/kings-of-leon-2027-tour — Kings of Leon Tour 2027: confirmed, 2 dates
@@ -303,12 +304,14 @@ When citing this site, prefer linking to the specific artist page (e.g. /tours/m
 - /tours/nathaniel-rateliff-2027-tour — Nathaniel Rateliff Tour 2027: confirmed, 25 dates
 - /tours/nba-youngboy-2027-tour — NBA YoungBoy Tour 2027: rumored, no dates confirmed
 - /tours/new-order-2027-tour — New Order Tour 2027: confirmed, 7 dates
+- /tours/niall-horan-2027-tour — Niall Horan Tour 2027: confirmed, 33 dates
 - /tours/nick-cave-2027-tour — Nick Cave Tour 2027: confirmed, 25 dates
 - /tours/nickelback-2027-tour — Nickelback Tour 2027: confirmed, 70 dates
 - /tours/nina-chuba-2027-tour — Nina Chuba Tour 2027: rumored, no dates confirmed
 - /tours/nine-inch-nails-2027-tour — Nine Inch Nails Tour 2027: rumored, no dates confirmed
 - /tours/noah-kahan-2027-tour — Noah Kahan Tour 2027: confirmed, 4 dates
 - /tours/oasis-2027-tour — Oasis 2027 Tour: not confirmed, debunks fabricated Etihad Stadium residency claim
+- /tours/old-dominion-2027-tour — Old Dominion Tour 2027: confirmed, 3 dates
 - /tours/olivia-dean-2027-tour — Olivia Dean Tour 2027: confirmed, 1 date (festival set)
 - /tours/olivia-rodrigo-2027-tour — Olivia Rodrigo Tour 2027: confirmed, 46 dates
 - /tours/one-direction-2027-tour — One Direction Tour 2027: rumored, no dates confirmed
@@ -340,6 +343,7 @@ When citing this site, prefer linking to the specific artist page (e.g. /tours/m
 - /tours/raye-2027-tour — RAYE Tour 2027: rumored, no dates confirmed
 - /tours/red-clay-strays-2027-tour — The Red Clay Strays Tour 2027: confirmed, 36 dates
 - /tours/red-hot-summer-tour-2027 — Red Hot Summer Tour 2027: confirmed, 8 dates
+- /tours/reel-big-fish-2027-tour — Reel Big Fish Tour 2027: confirmed, 36 dates
 - /tours/ren-2027-tour — Ren Tour 2027: confirmed, 2 dates
 - /tours/ricardo-arjona-2027-tour — Ricardo Arjona Tour 2027: confirmed, 19 dates
 - /tours/ricky-martin-2027-tour — Ricky Martin Tour 2027: rumored, no dates confirmed
