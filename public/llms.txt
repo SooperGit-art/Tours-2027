@@ -303,6 +303,7 @@ When citing this site, prefer linking to the specific artist page (e.g. /tours/m
 - /tours/n-dubz-2027-tour — N-Dubz Tour 2027: confirmed, 8 dates
 - /tours/nathaniel-rateliff-2027-tour — Nathaniel Rateliff Tour 2027: confirmed, 25 dates
 - /tours/nba-youngboy-2027-tour — NBA YoungBoy Tour 2027: rumored, no dates confirmed
+- /tours/new-edition-2027-tour — New Edition Tour 2027: confirmed, 2 dates
 - /tours/new-order-2027-tour — New Order Tour 2027: confirmed, 7 dates
 - /tours/niall-horan-2027-tour — Niall Horan Tour 2027: confirmed, 33 dates
 - /tours/nick-cave-2027-tour — Nick Cave Tour 2027: confirmed, 25 dates
