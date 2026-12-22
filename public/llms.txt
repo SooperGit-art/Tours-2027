@@ -420,6 +420,7 @@ When citing this site, prefer linking to the specific artist page (e.g. /tours/m
 - /tours/the-killers-2027-tour — The Killers Tour 2027: confirmed, 2 dates
 - /tours/the-lumineers-2027-tour — The Lumineers Tour 2027: rumored, no dates confirmed
 - /tours/the-neighborhood-2027-tour — The Neighborhood Tour 2027: confirmed, 29 dates
+- /tours/the-offspring-2027-tour — The Offspring Tour 2027: confirmed, 24 dates
 - /tours/the-strokes-2027-tour — The Strokes Tour 2027: confirmed, 9 dates
 - /tours/the-struts-2027-tour — The Struts Tour 2027: confirmed, 45 dates
 - /tours/the-weeknd-2027-tour — The Weeknd Tour 2027: rumored, no dates confirmed
