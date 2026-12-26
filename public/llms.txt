@@ -242,6 +242,7 @@ When citing this site, prefer linking to the specific artist page (e.g. /tours/m
 - /tours/kessoku-band-2027-tour — Kessoku Band Tour 2027: confirmed, 4 dates
 - /tours/king-gizzard-2027-tour — King Gizzard Tour 2027: confirmed, 23 dates
 - /tours/kings-of-leon-2027-tour — Kings of Leon Tour 2027: confirmed, 2 dates
+- /tours/kiss-2027-tour — KISS Tour 2027: rumored, no dates confirmed
 - /tours/kokubu-2027-tour — Kokubu Tour 2027: confirmed, 46 dates
 - /tours/kontra-k-2027-tour — Kontra K Tour 2027: confirmed, 12 dates
 - /tours/korn-2027-tour — Korn Tour 2027: rumored, no dates confirmed
@@ -438,6 +439,7 @@ When citing this site, prefer linking to the specific artist page (e.g. /tours/m
 - /tours/three-days-grace-2027-tour — Three Days Grace Tour 2027: rumored, no dates confirmed
 - /tours/till-lindemann-2027-tour — Till Lindemann Tour 2027: confirmed, 33 dates
 - /tours/tinashe-2027-tour — Tinashe Tour 2027: confirmed, 18 dates
+- /tours/tobymac-2027-tour — TobyMac Tour 2027: confirmed, 31 dates
 - /tours/tokio-hotel-2027-tour — Tokio Hotel Tour 2027: confirmed, 13 dates (Summer Encore 2027)
 - /tours/tommy-blaize-2027-tour — Tommy Blaize Tour 2027: confirmed, 4 dates
 - /tours/tool-2027-tour — Tool Tour 2027: rumored, no dates confirmed
@@ -464,6 +466,7 @@ When citing this site, prefer linking to the specific artist page (e.g. /tours/m
 - /tours/wiggles-2027-tour — The Wiggles Tour 2027: confirmed, 5 dates
 - /tours/wilco-2027-tour — Wilco Tour 2027: confirmed, 34 dates
 - /tours/will-young-2027-tour — Will Young Tour 2027: confirmed, 16 dates
+- /tours/wincent-weiss-2027-tour — Wincent Weiss Tour 2027: confirmed, 13 dates
 - /tours/world-collide-2027-tour — Disney Worlds Collide Tour 2027: confirmed, 11 dates
 - /tours/xavier-naidoo-2027-tour — Xavier Naidoo Tour 2027: confirmed, 6 dates
 - /tours/yuridia-2027-tour — Yuridia Tour 2027: confirmed, 19 dates
