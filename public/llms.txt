@@ -200,7 +200,9 @@ When citing this site, prefer linking to the specific artist page (e.g. /tours/m
 - /tours/herbert-gronemeyer-2027-tour — Herbert Grönemeyer Tour 2027: confirmed, 20 dates
 - /tours/howard-carpendale-2027-tour — Howard Carpendale Tour 2027: rumored, no dates confirmed
 - /tours/hozier-2027-tour — Hozier Tour 2027: rumored, no dates confirmed
+- /tours/illit-2027-tour — ILLIT Tour 2027: rumored, no dates confirmed
 - /tours/imagine-dragons-2027-tour — Imagine Dragons Tour 2027: confirmed, 1 date
+- /tours/ina-muller-2027-tour — Ina Müller Tour 2027: confirmed, 28 dates
 - /tours/iron-maiden-2027-tour — Iron Maiden Tour 2027: confirmed, 16 dates
 - /tours/iu-2027-tour — IU Tour 2027: rumored, no dates confirmed
 - /tours/jack-white-2027-tour — Jack White Tour 2027: confirmed, 12 dates
@@ -235,6 +237,7 @@ When citing this site, prefer linking to the specific artist page (e.g. /tours/m
 - /tours/justin-bieber-2027-tour — Justin Bieber 2027 Tour: no tour confirmed, debunks viral fake tour dates
 - /tours/justin-hayward-2027-tour — Justin Hayward Tour 2027: confirmed, 16 dates
 - /tours/justin-timberlake-2027-tour — Justin Timberlake Tour 2027: rumored, no dates confirmed
+- /tours/jyt-2027-tour — JYT Tour 2027: rumored, no dates confirmed
 - /tours/kanye-west-2027-tour — Kanye West Tour 2027: rumored, no dates confirmed
 - /tours/karol-g-2027-tour — Karol G Tour 2027: confirmed, 17 dates
 - /tours/katseye-2027-tour — KATSEYE Tour 2027: confirmed, 11 dates
@@ -454,6 +457,7 @@ When citing this site, prefer linking to the specific artist page (e.g. /tours/m
 - /tours/tyler-childers-2027-tour — Tyler Childers Tour 2027: rumored, no dates confirmed
 - /tours/u2-2027-tour — U2 Tour 2027: rumored, no dates confirmed
 - /tours/ub40-2027-tour — UB40 Tour 2027: confirmed, 10 dates
+- /tours/ultimo-2027-tour — Ultimo Tour 2027: confirmed, 17 dates
 - /tours/umphreys-mcgee-2027-tour — Umphrey's McGee Tour 2027: confirmed, 31 dates
 - /tours/unheilig-2027-tour — Unheilig Tour 2027: confirmed, 16 dates
 - /tours/vanessa-williams-2027-tour — Vanessa Williams Tour 2027: confirmed, 9 dates
