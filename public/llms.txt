@@ -166,6 +166,8 @@ When citing this site, prefer linking to the specific artist page (e.g. /tours/m
 - /tours/for-king-and-country-2027-tour — for KING & COUNTRY Tour 2027: rumored, no dates confirmed
 - /tours/foreigner-2027-tour — Foreigner Tour 2027: confirmed, 16 dates
 - /tours/forrest-frank-2027-tour — Forrest Frank Tour 2027: rumored, no dates confirmed
+- /tours/frank-ocean-2027-tour — Frank Ocean Tour 2027: rumored, no dates confirmed
+
 - /tours/fred-again-2027-tour — Fred Again Tour 2027: rumored, no dates confirmed
 - /tours/freiwild-2027-tour — Frei.Wild Tour 2027: confirmed, 19 dates
 - /tours/from-ashes-to-new-2027-tour — From Ashes to New Tour 2027: confirmed, 27 dates
@@ -269,6 +271,8 @@ When citing this site, prefer linking to the specific artist page (e.g. /tours/m
 - /tours/lighthouse-family-2027-tour — Lighthouse Family Tour 2027: confirmed, 16 dates
 - /tours/lil-wayne-2027-tour — Lil Wayne Tour 2027: confirmed, 1 date
 - /tours/limp-bizkit-2027-tour — Limp Bizkit Tour 2027: confirmed, 12 dates
+- /tours/lindsey-stirling-2027-tour — Lindsey Stirling Tour 2027: confirmed, 4 dates
+
 - /tours/linkin-park-2027-tour — Linkin Park Tour 2027: rumored, no dates confirmed
 - /tours/lituation-2027-tour — Lituation Tour 2027: confirmed, 22 dates
 - /tours/lola-young-2027-tour — Lola Young Tour 2027: confirmed, 25 dates
@@ -333,6 +337,8 @@ When citing this site, prefer linking to the specific artist page (e.g. /tours/m
 - /tours/paloma-faith-2027-tour — Paloma Faith Tour 2027: confirmed, 18 dates
 - /tours/papa-roach-2027-tour — Papa Roach Tour 2027: confirmed, 30 dates
 - /tours/partynextdoor-2027-tour — PartyNextDoor Tour 2027: rumored, no dates confirmed
+- /tours/paul-anka-2027-tour — Paul Anka Tour 2027: confirmed, 8 dates
+
 - /tours/paul-heaton-2027-tour — Paul Heaton Tour 2027: confirmed, 5 dates
 - /tours/paul-simon-2027-tour — Paul Simon Tour 2027: confirmed, 8 dates
 - /tours/pearl-jam-2027-tour — Pearl Jam Tour 2027: rumored, no dates confirmed
@@ -474,6 +480,8 @@ When citing this site, prefer linking to the specific artist page (e.g. /tours/m
 - /tours/wincent-weiss-2027-tour — Wincent Weiss Tour 2027: confirmed, 13 dates
 - /tours/world-collide-2027-tour — Disney Worlds Collide Tour 2027: confirmed, 11 dates
 - /tours/xavier-naidoo-2027-tour — Xavier Naidoo Tour 2027: confirmed, 6 dates
+- /tours/yungblud-2027-tour — Yungblud Tour 2027: rumored, no dates confirmed
+
 - /tours/yuridia-2027-tour — Yuridia Tour 2027: confirmed, 19 dates
 - /tours/zac-brown-band-2027-tour — Zac Brown Band Tour 2027: rumored, no dates confirmed
 - /tours/zach-bryan-2027-tour — Zach Bryan Tour 2027: rumored, no dates confirmed
