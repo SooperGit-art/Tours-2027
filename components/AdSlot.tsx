@@ -4,13 +4,17 @@ import { useEffect, useRef } from 'react'
 import { usePathname } from 'next/navigation'
 
 // Adsterra units supplied by the site owner (2026-12-31). One code per format;
-// the same 300x250 code is reused in two slots, so each banner is loaded in
-// its own iframe document — that isolates the global `atOptions` per slot and
-// lets every copy render instead of only the first.
+// the same 300x250 code is reused across slots (up to seven per tour page),
+// so each banner is loaded in its own iframe document — that isolates the
+// global `atOptions` per slot and lets every copy render instead of only
+// the first. Slots lazy-load as they approach the viewport and reserve
+// their full height up front, so unfilled slots never shift the layout;
+// they are not collapsed, because fill inside the cross-origin iframe
+// cannot be detected reliably and collapsing would reintroduce shift.
 const BANNERS = {
   '300x250': { key: 'b29e8908f8fa9a52521191b517ab3fef', width: 300, height: 250 },
   '728x90': { key: '17e3b1b25e1cb591c563e6f92a2465fd', width: 728, height: 90 }
-  // 160x600 intentionally not placed in this pilot: the sticky sidebar is
+  // 160x600 intentionally not placed: the sticky sidebar is
   // already taller than the viewport, so a 600px unit there would be
   // largely unviewable. Revisit if the sidebar layout changes.
 } as const
@@ -37,32 +41,54 @@ export default function AdSlot({
     const el = ref.current
     if (!el || el.dataset.loaded) return
     if (minWidth && !window.matchMedia(`(min-width: ${minWidth}px)`).matches) return
-    el.dataset.loaded = '1'
 
-    if (format === 'native') {
-      const script = document.createElement('script')
-      script.async = true
-      script.setAttribute('fetchpriority', 'high')
-      script.setAttribute('data-cfasync', 'false')
-      script.src = `https://bauval.org/21/${NATIVE_KEY}`
-      el.appendChild(script)
-      return
+    const load = () => {
+      if (el.dataset.loaded) return
+      el.dataset.loaded = '1'
+
+      if (format === 'native') {
+        const script = document.createElement('script')
+        script.async = true
+        script.setAttribute('fetchpriority', 'high')
+        script.setAttribute('data-cfasync', 'false')
+        script.src = `https://bauval.org/21/${NATIVE_KEY}`
+        el.appendChild(script)
+        return
+      }
+
+      const { key, width, height } = BANNERS[format]
+      const iframe = document.createElement('iframe')
+      iframe.width = String(width)
+      iframe.height = String(height)
+      iframe.title = 'Advertisement'
+      iframe.setAttribute('scrolling', 'no')
+      iframe.style.border = '0'
+      iframe.style.maxWidth = '100%'
+      iframe.srcdoc =
+        '<!doctype html><html><body style="margin:0;padding:0">' +
+        `<script>atOptions={'key':'${key}','format':'iframe','height':${height},'width':${width},'params':{}};</script>` +
+        `<script data-cfasync="false" src="https://bauval.org/22/${key}"></script>` +
+        '</body></html>'
+      el.appendChild(iframe)
     }
 
-    const { key, width, height } = BANNERS[format]
-    const iframe = document.createElement('iframe')
-    iframe.width = String(width)
-    iframe.height = String(height)
-    iframe.title = 'Advertisement'
-    iframe.setAttribute('scrolling', 'no')
-    iframe.style.border = '0'
-    iframe.style.maxWidth = '100%'
-    iframe.srcdoc =
-      '<!doctype html><html><body style="margin:0;padding:0">' +
-      `<script>atOptions={'key':'${key}','format':'iframe','height':${height},'width':${width},'params':{}};</script>` +
-      `<script data-cfasync="false" src="https://bauval.org/22/${key}"></script>` +
-      '</body></html>'
-    el.appendChild(iframe)
+    // With up to seven 300x250s on a page, loading every Adsterra script
+    // at mount is wasteful; start each slot ~800px before it scrolls in.
+    if (typeof IntersectionObserver === 'undefined') {
+      load()
+      return
+    }
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((e) => e.isIntersecting)) {
+          observer.disconnect()
+          load()
+        }
+      },
+      { rootMargin: '800px 0px' }
+    )
+    observer.observe(el)
+    return () => observer.disconnect()
   }, [format, minWidth])
 
   if (format === 'native') {

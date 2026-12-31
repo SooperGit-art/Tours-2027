@@ -296,6 +296,8 @@ export default function HomePage() {
       {/* Genres */}
       <GenreCards tours={tours} />
 
+      <AdSlot format="300x250" slot="home-between-genres-and-spotlight" />
+
       {/* Tour spotlight - in-text links to top pages */}
       <section className="mb-16 py-10 border-t border-black/10">
         <Eyebrow>Spotlight</Eyebrow>
@@ -373,6 +375,8 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      <AdSlot format="300x250" slot="home-between-approach-and-directory" />
 
       {/* A–Z directory */}
       <section className="mb-16 py-10 border-t border-black/10">

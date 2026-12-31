@@ -99,6 +99,156 @@ function splitAddress(city: string): { addressLocality: string; addressRegion?: 
   return { addressLocality: parts[0], addressRegion: parts.slice(1, -1).join(', '), addressCountry: last }
 }
 
+// --- In-content 300x250 density (RLWC pattern) ---------------------------
+// Same 300x250 code repeated through the MDX body: one slot after the
+// Quick answer section (the proven pilot position), then one every 3
+// content blocks, always with at least 2 true prose paragraphs between
+// two slots, capped at 7 per page. Short pages simply get fewer.
+// A "content block" is a paragraph, Callout, list, table or blockquote —
+// tour bodies are short (typically 5-7 prose paragraphs), so counting
+// paragraphs alone would leave most pages at the old 2 slots; counting
+// blocks with a 2-paragraph floor is what actually raises density while
+// keeping ads out of each other's way. Slots are only ever placed
+// BETWEEN top-level blocks: never inside a list, table or Callout, and
+// never inside the Quick answer, FAQ or contents sections. Body text,
+// headings and order are untouched — blocks are rejoined verbatim.
+const AD_300_CAP = 7
+const AD_300_EVERY_BLOCKS = 3
+const AD_300_MIN_PARAGRAPHS = 2
+
+function splitMdxBlocks(content: string): string[] {
+  const blocks: string[] = []
+  let cur: string[] = []
+  let inFence = false
+  let jsxDepth = 0
+  const flush = () => {
+    const text = cur.join('\n').trim()
+    if (text) blocks.push(text)
+    cur = []
+  }
+  for (const line of content.replace(/\r\n/g, '\n').split('\n')) {
+    if (line.trim() === '' && !inFence && jsxDepth === 0) {
+      flush()
+      continue
+    }
+    cur.push(line)
+    if (/^\s*```/.test(line)) inFence = !inFence
+    // Track multi-line JSX/HTML containers (Callout above all) so a blank
+    // line inside one never splits it.
+    const opens = line.match(/<(Callout|div|section|aside|figure|blockquote|table|ul|ol)\b(?![^>]*\/>)/g)
+    const closes = line.match(/<\/(Callout|div|section|aside|figure|blockquote|table|ul|ol)>/g)
+    if (opens) jsxDepth += opens.length
+    if (closes) jsxDepth = Math.max(0, jsxDepth - closes.length)
+  }
+  flush()
+  // Re-merge fragments of one construct: loose lists (blank line between
+  // items) and table continuations must stay a single block so no slot
+  // can land inside them.
+  const merged: string[] = []
+  const isList = (b: string) => /^\s*([-*+]|\d+[.)])\s/.test(b)
+  const isTable = (b: string) => /^\s*\|/.test(b)
+  for (const block of blocks) {
+    const prev = merged[merged.length - 1]
+    if (prev && ((isList(prev) && isList(block)) || (isTable(prev) && isTable(block)))) {
+      merged[merged.length - 1] = prev + '\n\n' + block
+    } else {
+      merged.push(block)
+    }
+  }
+  return merged
+}
+
+const isHeadingBlock = (b: string) => /^#{1,6}\s/.test(b)
+const isParagraphBlock = (b: string) =>
+  !isHeadingBlock(b) &&
+  !/^\s*([-*+]|\d+[.)])\s/.test(b) && // list
+  !/^\s*\|/.test(b) && // table
+  !/^\s*</.test(b) && // Callout / JSX / HTML
+  !/^\s*>/.test(b) && // blockquote
+  !/^\s*(```|~~~)/.test(b) && // code fence
+  !/^\s*(-{3,}|\*{3,}|_{3,})\s*$/.test(b) && // horizontal rule
+  !/^!\[[^\]]*\]\([^)]*\)$/.test(b.trim()) // image only
+const isContentBlock = (b: string) =>
+  !isHeadingBlock(b) && !/^\s*(-{3,}|\*{3,}|_{3,})\s*$/.test(b)
+const EXCLUDED_H2 =
+  /quick answer|frequently asked questions|^\s*faq\b|table of contents|^\s*contents\b|^\s*sources\b/i
+
+type BodyChunk = { source: string; adSlotAfter: string | null }
+
+// Split the MDX body into render chunks, each optionally followed by a
+// 300x250 slot. Chunk sources joined with blank lines reproduce the body.
+function planBodyChunks(content: string): BodyChunk[] {
+  const blocks = splitMdxBlocks(content)
+  const adsAfter = new Set<number>()
+  let ads = 0
+  let paragraphsSinceAd = 0
+  let blocksSinceAd = 0
+  let excluded = false
+  let quickAnswerAdPending = false
+  let eligibleParagraphs = 0
+  let secondParagraphIdx = -1
+  const place = (i: number) => {
+    adsAfter.add(i)
+    ads++
+    paragraphsSinceAd = 0
+    blocksSinceAd = 0
+  }
+
+  blocks.forEach((block, i) => {
+    const h2 = /^##\s/.test(block) ? block.match(/^##\s+(.*)$/m)?.[1].trim() ?? '' : null
+    if (h2 !== null) {
+      // Proven pilot slot: immediately after the Quick answer section
+      // (which on some pages includes its confirmed/rumor Callouts).
+      if (quickAnswerAdPending && ads < AD_300_CAP && i > 0 && !isHeadingBlock(blocks[i - 1])) {
+        place(i - 1)
+      }
+      quickAnswerAdPending = /quick answer/i.test(h2)
+      excluded = EXCLUDED_H2.test(h2)
+      return
+    }
+    if (isHeadingBlock(block) || excluded) return
+    if (isParagraphBlock(block)) {
+      paragraphsSinceAd++
+      eligibleParagraphs++
+      if (eligibleParagraphs === 2) secondParagraphIdx = i
+    }
+    if (isContentBlock(block)) blocksSinceAd++
+    if (
+      ads < AD_300_CAP &&
+      paragraphsSinceAd >= AD_300_MIN_PARAGRAPHS &&
+      blocksSinceAd >= AD_300_EVERY_BLOCKS &&
+      i < blocks.length - 1 // never trail the body: Sources/Native follow
+    ) {
+      place(i)
+    }
+  })
+  if (
+    quickAnswerAdPending &&
+    ads < AD_300_CAP &&
+    blocks.length > 0 &&
+    !isHeadingBlock(blocks[blocks.length - 1])
+  ) {
+    place(blocks.length - 1)
+  }
+  // Short-page floor: a body with 2+ prose paragraphs but too few blocks
+  // (or no Quick answer heading) still gets one in-content slot.
+  if (ads === 0 && secondParagraphIdx >= 0) place(secondParagraphIdx)
+
+  const chunks: BodyChunk[] = []
+  let cur: string[] = []
+  let slot = 0
+  blocks.forEach((block, i) => {
+    cur.push(block)
+    if (adsAfter.has(i)) {
+      slot++
+      chunks.push({ source: cur.join('\n\n'), adSlotAfter: `tour-300-${slot}` })
+      cur = []
+    }
+  })
+  if (cur.length > 0) chunks.push({ source: cur.join('\n\n'), adSlotAfter: null })
+  return chunks
+}
+
 export async function generateStaticParams() {
   return getAllTourSlugs().map((slug) => ({ slug }))
 }
@@ -235,16 +385,9 @@ export default function TourPage({ params }: { params: { slug: string } }) {
       ? `More ${frontmatter.genre} tours in 2027`
       : 'Related 2027 tours'
 
-  // Ad placement: split the MDX body at H2 boundaries so slots can sit
-  // after the Quick answer section and before the Ticket info section
-  // without changing any body text.
-  const bodySections = content.split(/(?=^## )/m).filter((s) => s.trim().length > 0)
-  const quickAnswerIdx = bodySections.findIndex((s) => /^##\s+Quick answer/i.test(s))
-  const ticketIdx = bodySections.findIndex((s) => /^##\s+Ticket/i.test(s))
-  const firstAdAfter = quickAnswerIdx >= 0 ? quickAnswerIdx : 0
-  let secondAdAfter =
-    ticketIdx > 0 ? ticketIdx - 1 : Math.max(0, bodySections.length - 2)
-  if (secondAdAfter <= firstAdAfter) secondAdAfter = -1
+  // Ad placement: 300x250 slots planned between MDX blocks (see
+  // planBodyChunks) without changing any body text.
+  const bodyChunks = planBodyChunks(content)
 
   // Single @graph block instead of one <script> per entity.
   const graphNodes: Record<string, unknown>[] = [
@@ -456,15 +599,10 @@ export default function TourPage({ params }: { params: { slug: string } }) {
       )}
 
       <div className="prose prose-neutral max-w-none prose-headings:font-display prose-h2:text-2xl prose-h2:mt-10 prose-h2:mb-4 prose-h2:border-b prose-h2:border-black/10 prose-h2:pb-2 prose-h3:text-lg prose-h3:mt-6 prose-a:text-accent prose-a:no-underline hover:prose-a:underline prose-strong:text-ink prose-table:text-sm prose-blockquote:border-accent prose-blockquote:not-italic prose-blockquote:font-normal prose-blockquote:text-muted">
-        {bodySections.map((section, i) => (
+        {bodyChunks.map((chunk, i) => (
           <div key={i}>
-            <MDXRemote source={section} components={{ Callout }} />
-            {i === firstAdAfter && (
-              <AdSlot format="300x250" slot="tour-after-quick-answer" />
-            )}
-            {i === secondAdAfter && (
-              <AdSlot format="300x250" slot="tour-before-ticket-info" />
-            )}
+            <MDXRemote source={chunk.source} components={{ Callout }} />
+            {chunk.adSlotAfter && <AdSlot format="300x250" slot={chunk.adSlotAfter} />}
           </div>
         ))}
       </div>
@@ -504,6 +642,10 @@ export default function TourPage({ params }: { params: { slug: string } }) {
           </div>
           <FAQAccordion faqs={frontmatter.faqs} />
         </div>
+      )}
+
+      {frontmatter.faqs && frontmatter.faqs.length > 0 && (
+        <AdSlot format="728x90" slot="tour-after-faq" minWidth={820} />
       )}
 
       <div className="mt-10 pt-8 border-t border-black/10">
