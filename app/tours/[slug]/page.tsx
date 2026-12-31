@@ -8,6 +8,7 @@ import Callout from '@/components/Callout'
 import JsonLd from '@/components/JsonLd'
 import FAQAccordion from '@/components/FAQAccordion'
 import RelatedTours from '@/components/RelatedTours'
+import AdSlot from '@/components/AdSlot'
 import { genreGradient } from '@/components/genreArt'
 
 const BASE_URL = 'https://2027.tours'
@@ -234,6 +235,17 @@ export default function TourPage({ params }: { params: { slug: string } }) {
       ? `More ${frontmatter.genre} tours in 2027`
       : 'Related 2027 tours'
 
+  // Ad placement: split the MDX body at H2 boundaries so slots can sit
+  // after the Quick answer section and before the Ticket info section
+  // without changing any body text.
+  const bodySections = content.split(/(?=^## )/m).filter((s) => s.trim().length > 0)
+  const quickAnswerIdx = bodySections.findIndex((s) => /^##\s+Quick answer/i.test(s))
+  const ticketIdx = bodySections.findIndex((s) => /^##\s+Ticket/i.test(s))
+  const firstAdAfter = quickAnswerIdx >= 0 ? quickAnswerIdx : 0
+  let secondAdAfter =
+    ticketIdx > 0 ? ticketIdx - 1 : Math.max(0, bodySections.length - 2)
+  if (secondAdAfter <= firstAdAfter) secondAdAfter = -1
+
   // Single @graph block instead of one <script> per entity.
   const graphNodes: Record<string, unknown>[] = [
     {
@@ -351,6 +363,8 @@ export default function TourPage({ params }: { params: { slug: string } }) {
         </div>
       </div>
 
+      <AdSlot format="728x90" slot="tour-below-hero" minWidth={820} />
+
       {/* Key facts — quick GEO/AIEO answer block */}
       <section aria-label="Key facts" className="mb-8 rounded-2xl border border-black/10 bg-black/[0.02] p-5 sm:p-6">
         <h2 className="text-xs font-semibold tracking-widest uppercase text-muted mb-4">Key facts</h2>
@@ -442,7 +456,17 @@ export default function TourPage({ params }: { params: { slug: string } }) {
       )}
 
       <div className="prose prose-neutral max-w-none prose-headings:font-display prose-h2:text-2xl prose-h2:mt-10 prose-h2:mb-4 prose-h2:border-b prose-h2:border-black/10 prose-h2:pb-2 prose-h3:text-lg prose-h3:mt-6 prose-a:text-accent prose-a:no-underline hover:prose-a:underline prose-strong:text-ink prose-table:text-sm prose-blockquote:border-accent prose-blockquote:not-italic prose-blockquote:font-normal prose-blockquote:text-muted">
-        <MDXRemote source={content} components={{ Callout }} />
+        {bodySections.map((section, i) => (
+          <div key={i}>
+            <MDXRemote source={section} components={{ Callout }} />
+            {i === firstAdAfter && (
+              <AdSlot format="300x250" slot="tour-after-quick-answer" />
+            )}
+            {i === secondAdAfter && (
+              <AdSlot format="300x250" slot="tour-before-ticket-info" />
+            )}
+          </div>
+        ))}
       </div>
 
       {frontmatter.sources && frontmatter.sources.length > 0 && (
@@ -469,6 +493,8 @@ export default function TourPage({ params }: { params: { slug: string } }) {
           </p>
         </div>
       )}
+
+      <AdSlot format="native" slot="tour-before-faq" />
 
       {frontmatter.faqs && frontmatter.faqs.length > 0 && (
         <div className="mt-10 pt-8 border-t border-black/10">

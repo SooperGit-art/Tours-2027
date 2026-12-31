@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from 'next'
 import Link from 'next/link'
 import Script from 'next/script'
 import JsonLd from '@/components/JsonLd'
+import { SocialBar } from '@/components/AdSlot'
 import './globals.css'
 
 export const viewport: Viewport = {
@@ -96,6 +97,7 @@ export default function RootLayout({
             <p>&copy; {new Date().getFullYear()} 2027.tours — Independent tour update tracker. Not affiliated with any artist or ticketing platform.</p>
           </div>
         </footer>
+        <SocialBar />
       </body>
     </html>
   )

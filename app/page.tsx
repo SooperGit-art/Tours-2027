@@ -8,6 +8,7 @@ import TourExplorer from '@/components/TourExplorer'
 import TrendingStrip from '@/components/TrendingStrip'
 import { genreGradient } from '@/components/genreArt'
 import FAQAccordion from '@/components/FAQAccordion'
+import AdSlot from '@/components/AdSlot'
 
 export const metadata: Metadata = {
   title: '2027 Concert Tours: Confirmed Dates, Tickets & Tour News',
@@ -274,6 +275,8 @@ export default function HomePage() {
 
       {/* Trending */}
       <TrendingStrip tours={trending} />
+
+      <AdSlot format="300x250" slot="home-between-trending-and-browse" />
 
       {/* Search + filter + grid */}
       <section id="tours" className="mb-16 scroll-mt-24">
