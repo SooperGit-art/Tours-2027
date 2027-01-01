@@ -249,6 +249,7 @@ When citing this site, prefer linking to the specific artist page (e.g. /tours/m
 - /tours/kenny-chesney-2027-tour — Kenny Chesney Tour 2027: confirmed, 20 dates
 - /tours/kessoku-band-2027-tour — Kessoku Band Tour 2027: confirmed, 4 dates
 - /tours/king-gizzard-2027-tour — King Gizzard Tour 2027: confirmed, 23 dates
+- /tours/kingfishr-2027-tour — Kingfishr Tour 2027: confirmed, 23 dates
 - /tours/kings-of-leon-2027-tour — Kings of Leon Tour 2027: confirmed, 2 dates
 - /tours/kiss-2027-tour — KISS Tour 2027: rumored, no dates confirmed
 - /tours/kokubu-2027-tour — Kokubu Tour 2027: confirmed, 46 dates
@@ -451,6 +452,7 @@ When citing this site, prefer linking to the specific artist page (e.g. /tours/m
 - /tours/the-struts-2027-tour — The Struts Tour 2027: confirmed, 45 dates
 - /tours/the-weeknd-2027-tour — The Weeknd Tour 2027: rumored, no dates confirmed
 - /tours/third-eye-blind-2027-tour — Third Eye Blind Tour 2027: confirmed, 28 dates
+- /tours/thomas-anders-2027-tour — Thomas Anders Tour 2027: confirmed, 10 dates
 - /tours/three-days-grace-2027-tour — Three Days Grace Tour 2027: rumored, no dates confirmed
 - /tours/till-lindemann-2027-tour — Till Lindemann Tour 2027: confirmed, 33 dates
 - /tours/tinashe-2027-tour — Tinashe Tour 2027: confirmed, 18 dates
