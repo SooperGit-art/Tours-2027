@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import NextLink from 'next/link'
 import { ShieldCheck, SearchX, Link2, HelpCircle, ArrowRight, BadgeCheck, LayoutGrid, Clock, Music2, ArrowUpRight } from 'lucide-react'
-import { getAllTours, type TourFrontmatter } from '@/lib/tours'
+import { getAllTours, type TourFrontmatter, type TourDate } from '@/lib/tours'
 import { homepageFaqs } from '@/lib/homepageFaqs'
 import JsonLd from '@/components/JsonLd'
 import TourExplorer from '@/components/TourExplorer'
@@ -134,6 +134,72 @@ function GenreCards({ tours }: { tours: TourFrontmatter[] }) {
 }
 
 
+type UpcomingTour = { tour: TourFrontmatter; firstDate: string; firstShow?: TourDate }
+
+const fmtDate = (iso: string) =>
+  new Date(iso + 'T00:00:00Z').toLocaleDateString('en-US', {
+    weekday: 'short',
+    month: 'short',
+    day: 'numeric',
+    year: 'numeric',
+    timeZone: 'UTC'
+  })
+
+function UpcomingSection({
+  eyebrow,
+  title,
+  intro,
+  items
+}: {
+  eyebrow: string
+  title: string
+  intro: string
+  items: UpcomingTour[]
+}) {
+  if (items.length === 0) return null
+  return (
+    <section className="mb-16">
+      <Eyebrow>{eyebrow}</Eyebrow>
+      <h2 className="font-display text-2xl sm:text-3xl font-bold mb-2">{title}</h2>
+      <p className="text-muted mb-6 max-w-2xl">{intro}</p>
+      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        {items.map(({ tour: t, firstDate, firstShow }) => (
+          <NextLink
+            key={t.slug}
+            href={`/tours/${t.slug}`}
+            className="group relative overflow-hidden rounded-2xl border border-black/10 bg-white p-5 hover:shadow-lg hover:-translate-y-0.5 transition-all duration-200"
+          >
+            <div
+              aria-hidden
+              className={`absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r ${genreGradient(t.genre)}`}
+            />
+            <p className="text-xs font-semibold tracking-wide uppercase text-accent mb-2">
+              Starts {fmtDate(firstDate)}
+            </p>
+            <h3 className="font-display text-lg font-bold leading-snug group-hover:text-accent transition-colors">
+              {t.artist}
+            </h3>
+            <p className="text-sm text-muted mt-1 line-clamp-2">{t.tourName}</p>
+            {firstShow && (
+              <p className="text-xs text-muted mt-3">
+                First show: {firstShow.city}
+                {firstShow.venue ? ` · ${firstShow.venue}` : ''}
+              </p>
+            )}
+            <span className="inline-flex items-center gap-1 text-xs font-semibold text-accent mt-3">
+              {t.dates?.length || 0} confirmed dates
+              <ArrowRight
+                size={13}
+                className="group-hover:translate-x-0.5 transition-transform"
+              />
+            </span>
+          </NextLink>
+        ))}
+      </div>
+    </section>
+  )
+}
+
 function Eyebrow({ children }: { children: React.ReactNode }) {
   return <p className="text-xs font-semibold tracking-widest uppercase text-accent mb-2">{children}</p>
 }
@@ -158,6 +224,36 @@ export default function HomePage() {
   const latestUpdates = [...tours]
     .sort((a, b) => b.lastUpdated.localeCompare(a.lastUpdated) || a.artist.localeCompare(b.artist))
     .slice(0, 5)
+
+  // Upcoming confirmed tours, soonest first show first (build-time "today";
+  // the site rebuilds on every publish, so this stays current)
+  const todayIso = new Date().toISOString().slice(0, 10)
+  const addDays = (iso: string, n: number) => {
+    const d = new Date(iso + 'T00:00:00Z')
+    d.setUTCDate(d.getUTCDate() + n)
+    return d.toISOString().slice(0, 10)
+  }
+  const upcoming: UpcomingTour[] = confirmedTours
+    .flatMap((t) => {
+      const future = (t.dates || [])
+        .map((d) => d.date)
+        .filter((d) => d >= todayIso)
+        .sort()
+      if (future.length === 0) return []
+      return [
+        {
+          tour: t,
+          firstDate: future[0],
+          firstShow: (t.dates || []).find((d) => d.date === future[0])
+        }
+      ]
+    })
+    .sort((a, b) => a.firstDate.localeCompare(b.firstDate) || a.tour.artist.localeCompare(b.tour.artist))
+  const upcomingThisWeek = upcoming.filter((u) => u.firstDate <= addDays(todayIso, 7)).slice(0, 8)
+  const upcomingThisMonth = upcoming
+    .filter((u) => u.firstDate > addDays(todayIso, 7) && u.firstDate <= addDays(todayIso, 30))
+    .slice(0, 8)
+  const rumoredCount = tours.filter((t) => t.status === 'rumored').length
 
   const azTours = [...tours].sort((a, b) => a.artist.localeCompare(b.artist))
   const marqueeArtists = [...tours].sort((a, b) => a.artist.localeCompare(b.artist))
@@ -279,6 +375,47 @@ export default function HomePage() {
       {/* Trending */}
       <TrendingStrip tours={trending} />
 
+      {/* Intro text */}
+      <section className="mb-16 max-w-3xl">
+        <Eyebrow>2027 concert tours</Eyebrow>
+        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-4">
+          Every 2027 tour, confirmed or rumored, in one place
+        </h2>
+        <div className="space-y-4 text-muted leading-relaxed">
+          <p>
+            2027 is shaping up to be one of the biggest touring years in recent memory, and
+            this tracker follows all of it. Right now we list {tours.length} artists: {confirmedCount}{' '}
+            with officially announced 2027 tour dates ({totalDates.toLocaleString()} shows in
+            total) and {rumoredCount} more whose 2027 plans are still rumor, speculation, or
+            quiet hints from the artists themselves. Every page separates what is confirmed
+            from what is not, links to official sources, and is re-checked as announcements
+            land — so if a date is listed here as confirmed, it came from the artist, the
+            venue, or the promoter, not from a fan-made poster.
+          </p>
+          <p>
+            Whether you are planning around a stadium run, a club tour, or a festival
+            appearance, start with the tours kicking off soonest below, browse the full
+            directory, or search for a specific artist. New pages are added as tours trend
+            and announce, and existing pages are refreshed daily as dates are added,
+            moved, or cancelled.
+          </p>
+        </div>
+      </section>
+
+      {/* Upcoming tours */}
+      <UpcomingSection
+        eyebrow="Upcoming tours"
+        title="2027 tours starting this week"
+        intro="Confirmed tours whose first 2027 show falls in the next seven days. Dates and venues are from official announcements — check each page for the full schedule and ticket links."
+        items={upcomingThisWeek}
+      />
+      <UpcomingSection
+        eyebrow="Coming soon"
+        title="2027 tours starting this month"
+        intro="More confirmed 2027 tours getting under way in the next 30 days, soonest first. If tickets are still on sale, the official link is on the tour page."
+        items={upcomingThisMonth}
+      />
+
       <AdSlot format="300x250" slot="home-between-trending-and-browse" />
 
       {/* Search + filter + grid */}
@@ -295,6 +432,33 @@ export default function HomePage() {
 
       {/* Latest updates */}
       <LatestUpdates tours={latestUpdates} />
+
+      {/* Tickets text */}
+      <section className="mb-16 max-w-3xl">
+        <Eyebrow>Tickets</Eyebrow>
+        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-4">
+          When do 2027 tour tickets go on sale?
+        </h2>
+        <div className="space-y-4 text-muted leading-relaxed">
+          <p>
+            For most 2027 tours, tickets go on sale within days of the announcement —
+            usually a fan-club or artist presale first, then a general on-sale the same
+            week. Stadium and arena tours announced a year or more ahead often sell out
+            their first dates quickly and add extra shows, so a tour page that shows one
+            night in your city today may show two or three next month. That is exactly
+            the kind of change our daily refresh catches: added dates, second legs,
+            venue upgrades, and postponements are folded into each page as they are
+            announced.
+          </p>
+          <p>
+            One warning that applies to every artist on this site: if a page here says a
+            tour is rumored, there are no official tickets to buy yet, whatever a resale
+            site claims. Fake "2027 tour" posters and placeholder ticket listings appear
+            for big names months before any real announcement. We call those out on the
+            artist's page, and the only ticket links we publish are official ones.
+          </p>
+        </div>
+      </section>
 
       {/* Genres */}
       <GenreCards tours={tours} />
@@ -342,6 +506,44 @@ export default function HomePage() {
             </NextLink>{' '}
             are the metal and rock dates to track. Every page is re-verified against official
             sources — check the "Updated" date at the top of each tour page.
+          </p>
+        </div>
+      </section>
+
+      {/* Rumored tours text */}
+      <section className="mb-16 max-w-3xl">
+        <Eyebrow>Still unconfirmed</Eyebrow>
+        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-4">
+          Rumored 2027 tours we are watching
+        </h2>
+        <div className="space-y-4 text-muted leading-relaxed">
+          <p>
+            Not every big name has announced 2027 plans yet. The{' '}
+            <NextLink href="/tours/coldplay-2027-tour" className="text-accent hover:underline font-medium">
+              Coldplay Tour 2027
+            </NextLink>
+            ,{' '}
+            <NextLink href="/tours/drake-2027-tour" className="text-accent hover:underline font-medium">
+              Drake Tour 2027
+            </NextLink>
+            ,{' '}
+            <NextLink href="/tours/justin-bieber-2027-tour" className="text-accent hover:underline font-medium">
+              Justin Bieber Tour 2027
+            </NextLink>{' '}
+            and{' '}
+            <NextLink href="/tours/morgan-wallen-2027-tour" className="text-accent hover:underline font-medium">
+              Morgan Wallen Tour 2027
+            </NextLink>{' '}
+            pages are among the most searched on this site, and all four are still
+            unconfirmed — no official dates exist for any of them today. Each page lays
+            out what is actually known: recent statements, album cycles, festival
+            bookings, and which circulating "leaked" schedules are fake.
+          </p>
+          <p>
+            Rumored pages are re-researched on a rolling basis, so the moment an
+            announcement becomes official, the page flips to confirmed with the real
+            dates, venues, and ticket links. Until then, treat any site selling you
+            tickets for these tours with suspicion.
           </p>
         </div>
       </section>
