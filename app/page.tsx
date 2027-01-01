@@ -258,7 +258,10 @@ export default function HomePage() {
         <div className="relative mt-10 -mx-6 sm:-mx-12 overflow-hidden" aria-hidden>
           <div className="absolute left-0 top-0 bottom-0 w-16 bg-gradient-to-r from-ink to-transparent z-10 pointer-events-none" />
           <div className="absolute right-0 top-0 bottom-0 w-16 bg-gradient-to-l from-ink to-transparent z-10 pointer-events-none" />
-          <div className="flex whitespace-nowrap animate-marquee w-max">
+          <div
+            className="flex whitespace-nowrap animate-marquee w-max"
+            style={{ animationDuration: `${marqueeArtists.length * 3}s` }}
+          >
             {[0, 1].map((copy) => (
               <div key={copy} className="flex shrink-0">
                 {marqueeArtists.map((t) => (
